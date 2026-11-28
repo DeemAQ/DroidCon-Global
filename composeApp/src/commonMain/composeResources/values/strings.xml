@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_title">DroidCon Global</string>
+    <string name="session_details">Session details</string>
+    <string name="back">Back</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    <string name="refresh_tooltip">Refresh (Ctrl+R)</string>
+    <string name="no_sessions">No sessions yet</string>
+    <string name="select_session">Select a session to see its details</string>
+    <string name="description">Description</string>
+    <string name="speaker">Speaker</string>
+    <string name="speaker_to_be_announced">Speaker to be announced</string>
+    <string name="service_session">Service</string>
+    <string name="time_range">%1$s – %2$s</string>
+
+    <string name="error_no_internet">No internet connection</string>
+    <string name="error_request_timeout">The request timed out</string>
+    <string name="error_server">The server is not responding right now</string>
+    <string name="error_serialization">The schedule could not be read</string>
+    <string name="error_unknown">Something went wrong</string>
+    <string name="offline_showing_saved_schedule">You are offline. Showing the saved schedule.</string>
+</resources>
